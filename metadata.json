@@ -1,0 +1,6 @@
+{
+  "name": "Pre-9th CS Interactive Revision Lab",
+  "description": "Interactive educational simulations for Pakistani Pre-9th Computer Science (Chapter 1 Complete and Chapter 2 Importance of Troubleshooting, Page 39).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
