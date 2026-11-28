@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Pre-9th CS Learning Lab Emblem">
-  <rect x="4" y="4" width="56" height="56" rx="14" fill="#0369A1"/>
-  <rect x="14" y="16" width="36" height="24" rx="4" fill="#E0F2FE"/>
-  <rect x="24" y="40" width="16" height="5" fill="#BAE6FD"/>
-  <rect x="18" y="45" width="28" height="4" rx="2" fill="#E0F2FE"/>
-  <text x="32" y="32" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#0369A1">01</text>
-</svg>
